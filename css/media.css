@@ -1,0 +1,126 @@
+@media screen and (max-width:720px) {
+   .header__nav {
+    flex-direction: column;
+    gap: 30px;
+   } 
+
+   .about-us__main-desc {
+      flex-direction: column;
+
+   }
+
+   .about-us__main-desc-text {
+      max-width: 545px;
+   }
+
+.contact__nav-title {
+   text-align: center;
+}
+
+.contact__nav-bottom {
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+}
+
+.contact__nav-right {
+   text-align: center;
+}
+
+.contact__nav-desc {
+   text-align: center;
+}
+}
+
+@media screen and (max-width:575px) {
+.about-us__main-desc-img {
+  max-width: 400px;
+  width: 100%;
+}
+
+
+.about-us__main-desc-img img {
+  max-width: 400px;
+}
+
+  .about-us__main-desc-text {
+      max-width: 400px;
+   }
+
+}
+
+@media screen and (max-width:500px) {
+
+   .banner__travel-title {
+      font-size: 60px;
+   }
+
+   .banner__travel-text {
+      font-size: 25px;
+   }
+
+   .catalog__nav-card-link {
+    padding: 0 32px;
+}
+
+.contact__nav-title {
+   text-align: center;
+}
+
+.contact__nav-bottom {
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+}
+
+.contact__nav-right {
+   text-align: center;
+}
+
+.contact__nav-desc {
+   text-align: center;
+}
+}
+
+@media screen and (max-width:425px) {
+.about-us__main-desc-img img {
+  max-width: 300px;
+}
+
+  .about-us__main-desc-text {
+      max-width: 300px;
+   }
+
+   .about-us__main-desc-text-top {
+      font-size: 15px;
+   }
+
+   .about-us__main-desc-text-bottom {
+      font-size: 15px;
+   }
+
+   .about-us__main-title {
+      font-size: 35px;
+   }
+
+   .contact__nav-title {
+      font-size: 35px;
+   }
+   
+   .contact__nav-desc {
+      font-size: 15px;
+   }
+
+   .contact__nav-phone {
+      font-size: 15px;
+   }
+
+   .contact__nav-gmail {
+      font-size: 15px;
+   }
+
+.catalog__nav-card-text {
+   font-size: 15px;
+}
+}
+
